@@ -1,1 +1,1 @@
-Welcome to the zencad wiki!
+You can find zencad's manual here: https://mirmik.github.io/zencad/
